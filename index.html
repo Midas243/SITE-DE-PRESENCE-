@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Présence Online</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-100 min-h-screen text-slate-800">
+
+  <!-- Header -->
+  <header class="bg-indigo-600 text-white shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 py-5 flex items-center justify-between">
+      
+      <div>
+        <h1 class="text-2xl font-bold">Présence Online</h1>
+        <p class="text-sm text-indigo-100">
+          Suivi de présence des étudiants
+        </p>
+      </div>
+
+      <div class="w-10 h-10 rounded-full bg-white text-indigo-600 flex items-center justify-center font-bold">
+        P
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="px-4 py-8">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="bg-white rounded-3xl p-6 shadow-md">
+        
+        <h2 class="text-2xl font-bold mb-2">
+          Bienvenue 👋
+        </h2>
+
+        <p class="text-slate-600 text-sm leading-relaxed">
+          Consultez facilement votre historique de présence
+          et suivez vos cours en ligne.
+        </p>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-2 gap-4 mt-6">
+
+          <div class="bg-green-100 rounded-2xl p-4">
+            <p class="text-sm text-green-700 font-medium">
+              Présences
+            </p>
+            <h3 class="text-2xl font-bold text-green-800 mt-1">
+              18
+            </h3>
+          </div>
+
+          <div class="bg-red-100 rounded-2xl p-4">
+            <p class="text-sm text-red-700 font-medium">
+              Absences
+            </p>
+            <h3 class="text-2xl font-bold text-red-800 mt-1">
+              2
+            </h3>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Tableau des présences -->
+  <section class="px-4 pb-10">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-xl font-bold">
+          5 derniers jours
+        </h2>
+
+        <a href="code.html"
+           class="text-indigo-600 font-semibold text-sm hover:underline">
+          Voir plus
+        </a>
+      </div>
+
+      <!-- Table mobile first -->
+      <div class="bg-white rounded-3xl shadow-md overflow-hidden">
+
+        <!-- Header -->
+        <div class="grid grid-cols-3 bg-indigo-600 text-white text-sm font-semibold p-4">
+          <div>Date</div>
+          <div>Cours</div>
+          <div>Status</div>
+        </div>
+
+        <!-- Ligne 1 -->
+        <div class="grid grid-cols-3 p-4 border-b text-sm items-center">
+          <div>13/05/2026</div>
+          <div>Gouvernance et RSE</div>
+          <div>
+            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold">
+              Présent
+            </span>
+          </div>
+        </div>
+
+        <!-- Ligne 2 -->
+        <div class="grid grid-cols-3 p-4 border-b text-sm items-center">
+          <div>12/05/2026</div>
+          <div>Introduction aux systèmes d'information</div>
+          <div>
+            <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-semibold">
+              Absent
+            </span>
+          </div>
+        </div>
+
+        <!-- Ligne 3 -->
+        <div class="grid grid-cols-3 p-4 border-b text-sm items-center">
+          <div>11/05/2026</div>
+          <div>Psycologie du travail</div>
+          <div>
+            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold">
+              Présent
+            </span>
+          </div>
+        </div>
+
+        <!-- Ligne 4 -->
+        <div class="grid grid-cols-3 p-4 border-b text-sm items-center">
+          <div>10/05/2026</div>
+          <div>Developpement et perennité des entreprises</div>
+          <div>
+            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold">
+              Présent
+            </span>
+          </div>
+        </div>
+
+        <!-- Ligne 5 -->
+        <div class="grid grid-cols-3 p-4 text-sm items-center">
+          <div>09/05/2026</div>
+          <div>Gestion des risques</div>
+          <div>
+            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold">
+              Présent
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center text-sm text-slate-500 py-6">
+    © 2026 Présence Online - Tous droits réservés
+  </footer>
+
+</body>
+</html>
